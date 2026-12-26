@@ -39,3 +39,7 @@ This project demonstrates practical Bash scripting, Linux resource monitoring, c
 ## Project Status
 
 Educational project under active development
+
+
+## Author : Shogun
+Beginner DevOps Learning Project
